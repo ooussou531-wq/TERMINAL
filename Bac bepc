@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>terminal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0077b6;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 { margin: 0; }
+    main {
+      padding: 20px;
+    }
+    ul { list-style-type: none; padding: 0; }
+    li {
+      margin: 10px 0;
+      background: white;
+      padding: 10px;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    a {
+      color: #0077b6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      background: #023e8a;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TERMINAL</h1>
+    <p>Site éducatif .</p>
+  </header>
+
+  <main>
+    <h2>📂 Documents disponibles</h2>
+    <ul>
+Bienvenue sur TERMINAL, la plateforme dédiée aux élèves, étudiants ! 📚 Retrouvez ici plus de documents PDF gratuits : cours, exercices, corrigés et fiches pratiques dans toutes les matières. Que vous soyez au cycle , au secondaire ou en formation professionnelle, notre objectif est de vous offrir un accès simple, rapide et libre au savoir. Commencez dès maintenant votre apprentissage
+<li><a
+href="docs/maths.pdf" target="_blank">Cours de Mathématiques</a></li>
+      <li><a href="docs/sciences.pdf" target="_blank">Cours de Sciences de Vie et de la terre</a></li>
+      <li><a href="docs/bac 2025 sujet corrigé de maths.pdf" target="_blank">bac 2025 sujets corrigé de maths</a></li>
+      <li><a href="docs/physique.pdf" target="_blank">cours de physique chimie</a></li>
+      <li><a href="docs/bac 2024 sujet corrigé de maths.pdf" target="_blank">bac 2024 sujets corrigé de maths</a></li>
+      <li><a href="docs/bac 2025 sujet corrigé de PC.pdf" target="_blank">bac 2025 sujets corrigé de PC</a></li>
+      <li><a href="docs/bac 2024 sujet corrigé de maths.pdf" target="_blank">bac 2024 sujets corrigé de PC</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 TERMINAL | Tous droits réservés</p>
+  </footer>
+</body>
+</html>
